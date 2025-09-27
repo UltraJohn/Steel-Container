@@ -1,0 +1,12 @@
+{
+  "name": "steel-container",
+  "version": "1.0.0",
+  "title": "Steel Container",
+  "author": "UltraJohn",
+  "homepage": "https://mods.factorio.com/mod/steel-container",
+  "description": "A large 6x3 steel container, perfect for use with train depots.",
+  "factorio_version": "2.0",
+  "dependencies": [
+    "base >= 2.0.0"
+  ]
+}
